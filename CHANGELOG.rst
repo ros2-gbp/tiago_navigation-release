@@ -2,6 +2,9 @@
 Changelog for package tiago_laser_sensors
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+4.13.0 (2026-07-07)
+-------------------
+
 4.12.0 (2025-12-11)
 -------------------
 * Point Cloud filter pipeline
